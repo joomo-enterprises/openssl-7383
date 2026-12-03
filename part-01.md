@@ -29,7 +29,7 @@ libraries and a command-line program:
   test a handshake, or sign a file.
 
 It is licensed under Apache 2.0 and developed by the OpenSSL Project. The
-current lines are 3.0 (long-term support), 3.4, 3.5, 3.6 and 4.0, plus a
+current lines are 3.0 (long-term support), 3.4, 3.5, 3.6, 4.0 and 4.1, plus a
 separately validated FIPS provider for regulated environments.
 
 ## A plain-language analogy

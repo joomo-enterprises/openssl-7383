@@ -84,8 +84,10 @@ ships no regression test. That limit is stated in `PATCH/BUILD.md`.
 - GitHub: `github.com/joomo-enterprises/openssl-7383`, release `v1.0.0` with
   `openssl-cve-2026-7383-docs.zip` (`zip -r`).
 - Download item: `openssl-cve-2026-7383-documentation-set`, kind `download`,
-  `topic_slug: core-infrastructure`, `series: openssl-part-`, v1.0.0,
-  `author: Site Admin`.
+  Mongo `_id` **`6b11dd3815a88308a19fb4a6`**, `topic_slug: core-infrastructure`,
+  `series: openssl-part-`, v1.0.0, `author: Site Admin`. Published live
+  2026-12-04: 10 articles 200, 20 figures 200, one module per article, zero
+  donation markers, zero `/mnt/` paths.
 
 ## Per-part hometext
 

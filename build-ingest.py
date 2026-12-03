@@ -3,6 +3,7 @@
 import json
 import re
 import os
+import sys
 
 import markdown
 
@@ -82,6 +83,22 @@ def build_story(part_no: int) -> dict:
 
 
 stories = [build_story(n) for n in range(1, 11)]
+
+if len(sys.argv) >= 3 and sys.argv[1] == "--update":
+    n = int(sys.argv[2])
+    one = build_story(n)
+    js = """const s = %s;
+const r = db.stories.updateOne({slug: s.slug}, {$set: {
+  bodytext: s.bodytext, hometext: s.hometext, title: s.title,
+  updated_at: new Date()
+}});
+print("matched=" + r.matchedCount + " modified=" + r.modifiedCount);
+""" % json.dumps(one, indent=1)
+    out = "/home/sardius/.hermes/cache/scratch/openssl-update-part%02d.js" % n
+    with open(out, "w", encoding="utf-8") as fh:
+        fh.write(js)
+    print("Wrote", out)
+    raise SystemExit(0)
 
 js = """const now = new Date();
 const topic = ObjectId("%s");
